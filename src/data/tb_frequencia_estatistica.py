@@ -1,7 +1,7 @@
 #%%
 import pandas as pd
 import sqlite3
-df = pd.read_parquet("pns_violencia_domestica_2019.parquet")
+df = pd.read_parquet("data/pns_violencia_domestica_2019.parquet")
 # df= df.groupby(['uf', 'raca_cor']).count()
 df.head(50)
 #%%

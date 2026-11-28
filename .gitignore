@@ -1,4 +1,6 @@
-/data
+/data/processed/Violencia_Domestica.db
+/data/raw/pns_proxy_violencia_desconhecida_2013.parquet
+/data/raw/pns_domestica_2019.parquet
+reports/*.xlsx
 *.parquet
-/reports
 /.vscode
