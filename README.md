@@ -24,4 +24,7 @@ tipos de analises
 ## Análises: 
 - Em `src/analises/Medidas.py`, abordo: somar, média, mínimo, máximo, mediana, quartis e moda da idade.
 - Em `src/analises/tb_frequencia_estatistica.py`, produzo uma tabela de frequência de ocorrência de raça e parceiro intimo.
-- Em `reports/`,  está os resultados em formato xlsx 
+
+## Resultados
+- Em `reports/`,  está os resultados em formato `xlsx` 
+- Em `notebooks/` está o passo a passo em formato `ipynb` para chegar nas tabelas `xlsx`
