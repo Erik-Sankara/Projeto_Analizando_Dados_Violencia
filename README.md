@@ -20,3 +20,5 @@ tipos de analises
 | └── sql/ #tratamento de dados  
 ├── .gitignore  
 └── README.md  
+
+## Análises: Em `src/analises/` abordo: somar, média, mínimo, máximo, mediana, quartis e moda da idade.
