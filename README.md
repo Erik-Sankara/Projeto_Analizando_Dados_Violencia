@@ -15,7 +15,7 @@ tipos de analises
 │ ├── raw/ # Dados brutos (não versionados)  
 │ └── processed/ # Banco SQLite processado (não versionado)  
 ├── src/  
-│ └── data/ # Scripts de extração   
+│ └── data/ # Scripts de extração  
 | └── analise/ # Scripts de limpeza  
 | └── sql/ #tratamento de dados  
 ├── .gitignore  
