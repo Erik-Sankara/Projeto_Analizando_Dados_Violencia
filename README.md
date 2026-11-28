@@ -21,4 +21,6 @@ tipos de analises
 ├── .gitignore  
 └── README.md  
 
-## Análises: Em `src/analises/` abordo: somar, média, mínimo, máximo, mediana, quartis e moda da idade.
+## Análises: 
+- Em `src/analises/Medidas.py` abordo: somar, média, mínimo, máximo, mediana, quartis e moda da idade.
+- Em `src/analises/tb_frequencia_estatistica.py`, produzo uma tabela de frequência de ocorrência de raça e parceiro intimo.
