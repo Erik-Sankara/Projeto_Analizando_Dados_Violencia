@@ -11,12 +11,12 @@ tipos de analises
   partir dos dados brutos pelo script `src/data/lendo_data.py`.
 
 ## Estrutura do repositório
-├── data/
-│ ├── raw/ # Dados brutos (não versionados)
-│ └── processed/ # Banco SQLite processado (não versionado)
-├── src/
-│ └── data/ # Scripts de extração 
-| └── analise/ # Scripts de limpeza
-| └── sql/ #tratamento de dados
-├── .gitignore
-└── README.md
+├── data/  
+│ ├── raw/ # Dados brutos (não versionados)  
+│ └── processed/ # Banco SQLite processado (não versionado)  
+├── src/  
+│ └── data/ # Scripts de extração   
+| └── analise/ # Scripts de limpeza  
+| └── sql/ #tratamento de dados  
+├── .gitignore  
+└── README.md  
