@@ -11,7 +11,7 @@
 #%%
 import pandas as pd
 
-df = pd.read_parquet('data/pns_violencia_domestica_2019.parquet')
+df = pd.read_parquet('../../data/pns_violencia_domestica_2019.parquet')
 
 df.head()
 
