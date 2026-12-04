@@ -1,7 +1,6 @@
 #%%
 import pandas as pd
-import sqlite3
-df = pd.read_parquet("../../data/pns_violencia_domestica_2019.parquet")
+df = pd.read_parquet("../../data/raw/pns_violencia_domestica_2019.parquet")
 # df= df.groupby(['uf', 'raca_cor']).count()
 df.head(50)
 #%%
@@ -36,6 +35,6 @@ freq_parceiro["freq. Rel. acum."] = freq_parceiro["freq. Rel"].cumsum()
 # TRANSPONDO PARA XLSX
 # with pd.ExcelWriter("freq_parceiro.xlsx", engine="openpyxl") as writer:
 #     freq_parceiro.to_excel(writer, sheet_name="PARCEIRO", index=True)
-freq_raca, freq_parceiro
+freq_parceiro, freq_raca
 # %%
 

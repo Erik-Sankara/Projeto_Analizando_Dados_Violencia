@@ -26,5 +26,5 @@ tipos de analises
 - Em `src/analises/tb_frequencia_estatistica.py`, produzo uma tabela de frequência de ocorrência de raça e parceiro intimo.
 
 ## Resultados
-- Em `reports/`,  está os resultados em formato `xlsx` 
+- Em `reports/`,  está os resultados em formato `xlsx` e `png`
 - Em `notebooks/` está o passo a passo em formato `ipynb` para chegar nas tabelas `xlsx`
