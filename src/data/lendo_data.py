@@ -1,6 +1,6 @@
 # %%
 
-# CRIANDO UMA NOVA BASE 
+# CRIANDO UM NOVO BANCO DE DADOS
 import pandas as pd
 import sqlite3
 

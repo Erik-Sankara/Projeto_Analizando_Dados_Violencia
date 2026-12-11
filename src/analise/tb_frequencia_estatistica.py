@@ -24,7 +24,9 @@ freq_raca["freq. Rel. acum."] = freq_raca["freq. Rel"].cumsum()
 
 
 #FREQUENCIA ABSOLUTA POR PARCEIRO INTIMO
-freq_parceiro = df.groupby(["parceiro_intimo"]) [["parceiro_intimo"]].count().rename(columns={"parceiro_intimo": "freq. Abs"})
+freq_parceiro = (df.groupby(["parceiro_intimo"]) [["parceiro_intimo"]]
+                 .count()
+                 .rename(columns={"parceiro_intimo": "freq. Abs"}))
 # FREQUÊNCIA ACUMULADA
 freq_parceiro["freq. Abs. Acum."] = freq_parceiro["freq. Abs"].cumsum()
 # FREQUÊNCIA RELATIVA
