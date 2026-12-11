@@ -9,22 +9,23 @@ Pesquisa Nacional de Saúde (PNS) 2019. O objetivo é colocar em prática os est
 - O banco processado (`data/processed/Violencia_Domestica.db`) é gerado a
   partir dos dados brutos pelo script `src/data/lendo_data.py`.
 
-## Estrutura do repositório
+## Estrutura do repositório:
 ...
-├── data/
-│ ├── raw/ # Dados brutos (não versionados)
-│ └── processed/ # Banco SQLite processado (não versionado)
-├── notebooks/
-│ ├── demonstracoes.ipynb # Tabelas de frequência
-│ ├── graficos.ipynb # Gráficos
-│ └── intervalo_confianca.ipynb # IC e gráfico de intervalos
-├── reports/ # Gráficos (png) e tabelas (xlsx)
-├── src/
-│ ├── data/ # Extração
-│ ├── analise/ # Limpeza e análises
-│ └── sql/ # Tratamento de dados
-├── .gitignore
-└── README.md 
+
+├── data/  
+│ ├── raw/ # Dados brutos (não versionados)  
+│ └── processed/ # Banco SQLite processado (não versionado)  
+├── notebooks/  
+│ ├── demonstracoes.ipynb # Tabelas de frequência  
+│ ├── graficos.ipynb # Gráficos  
+│ └── intervalo_confianca.ipynb # IC e gráfico de intervalos  
+├── reports/ # Gráficos (png) e tabelas (xlsx)  
+├── src/  
+│ ├── data/ # Extração  
+│ ├── analise/ # Limpeza e análises  
+│ └── sql/ # Tratamento de dados  
+├── .gitignore  
+└── README.md   
 ...
 
 ## Análises: 
