@@ -49,7 +49,11 @@ Este projeto utilizou ferramentas de IA generativa (DeepSeek e Gemini) apenas co
 - Em um tema sensível como violência doméstica, a IA não foi usada para inferir, extrapolar ou tirar conclusões sobre os dados, apenas para apoiar tarefas técnicas.
 
 ## Resultados:
-- Em `reports/`,  está os resultados em formato `xlsx` e `png`
+- Em `reports/`,  está os resultados em formato `xlsx` e `png`.
+  - Exemplos:  
+    ![Total por estado/raça](reports/totalporEstadoRaca.png)
+    ![Concentração por idade](reports/histograma.png)
+    ![Quantidade por raça](reports/graficoQtdxRaca.png)
 - Em `notebooks/` está o passo a passo em formato `ipynb` para:
   - Chegar nas tabelas de medidas posteriormente colocadas em um `xlsx`.
   - Construir gráficos com bibliotecas `matplotlib` e `seaborn`.
