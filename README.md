@@ -54,3 +54,9 @@ Este projeto utilizou ferramentas de IA generativa (DeepSeek e Gemini) apenas co
   - Chegar nas tabelas de medidas posteriormente colocadas em um `xlsx`.
   - Construir gráficos com bibliotecas `matplotlib` e `seaborn`.
   - Criar um intervalo de confiança, capturar amostras e apresentar em um `gráfico de intervalos`
+
+## Referências e materiais de estudo
+### Vídeos (YouTube)
+
+- Estatística 2025. https://www.youtube.com/playlist?list=PLvlkVRRKOYFQGIZdz7BycJet9OncyXlbq — Téo Me Why  
+  *Tema:* Curso de Estatística Básica para pessoas iniciantes na área de dados.
