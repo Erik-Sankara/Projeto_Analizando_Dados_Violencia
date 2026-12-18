@@ -51,7 +51,7 @@ Este projeto utilizou ferramentas de IA generativa (DeepSeek e Gemini) apenas co
 ## Resultados:
 - Em `reports/`,  está os resultados em formato `xlsx` e `png`.
   - Exemplos:  
-    ![Total por estado/raça](reports/totalporEstadoRaca.png)
+    ![Gráfico de dispersão](reports/grafico_de_Dispersão.png)
     ![Concentração por idade](reports/histograma.png)
     ![Quantidade por raça](reports/graficoQtdxRaca.png)
 - Em `notebooks/` está o passo a passo em formato `ipynb` para:
